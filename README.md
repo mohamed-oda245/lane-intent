@@ -2,10 +2,10 @@
 
 One message from a customer, typed in Arabic script, Franco-Arab or English, and out comes what they want, with the two runners-up and their scores. It is what lets an assistant tell a price question from a complaint from a booking.
 
-1. **Twenty Intents** — booking, price, hours, location, human, cancel, complaint, opt-out and the rest of what a front desk deals with, with `offtopic` as a real label rather than a catch-all.
-2. **One Set of Features for Three Registers** — diacritics, alef and yeh forms, Franco digits and phone typing all normalise to the same features, so `3ayez a7gez` and `عايز أحجز` land in the same place.
-3. **Says When It Is Not Sure** — under 0.35 confidence the answer is `unclear` instead of a guess, because a wrong label costs more than asking again.
-4. **Nothing to Call** — the weights live in one file, so a message is classified in single-digit milliseconds with no key and no request.
+1. **Twenty Intents** → booking, price, hours, location, human, cancel, complaint, opt-out and the rest of what a front desk deals with, with `offtopic` as a real label rather than a catch-all.
+2. **One Set of Features for Three Registers** → diacritics, alef and yeh forms, Franco digits and phone typing all normalise to the same features, so `3ayez a7gez` and `عايز أحجز` land in the same place.
+3. **Says When It Is Not Sure** → under 0.35 confidence the answer is `unclear` instead of a guess, because a wrong label costs more than asking again.
+4. **Nothing to Call** → the weights live in one file, so a message is classified in single-digit milliseconds with no key and no request.
 
 ## What the tests show
 
