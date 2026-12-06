@@ -1,6 +1,6 @@
 # lane-intent
 
-A small intent classifier for the WhatsApp lane assistants: one customer message in, one intent out of 20, with the three likeliest labels and their scores.
+Sorts one WhatsApp message into one of 20 intents, in Egyptian Arabic, Franco-Arab or English, and returns the three likeliest labels with their scores. It is what lets an assistant tell a price question from a complaint from a booking.
 
 It runs from scratch. No API key, no network call, no model download: the weights in `data/model.npz` are all it uses, and the only dependency is NumPy.
 
