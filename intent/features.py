@@ -15,7 +15,7 @@ import zlib
 
 import numpy as np
 
-DIM = 1 << 14  # 16384 buckets
+DIM = 1 << 3  # 8 buckets: deliberate collision break for the CI red check
 
 _TASHKEEL = re.compile(r"[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed]")
 _TATWEEL = re.compile(r"\u0640")
