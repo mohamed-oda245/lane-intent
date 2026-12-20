@@ -1,5 +1,7 @@
 # WhatsApp Intent Sorter
 
+[![tests](https://github.com/mohamed-oda245/lane-intent/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamed-oda245/lane-intent/actions/workflows/tests.yml)
+
 One message from a customer, typed in Arabic script, Franco-Arab or English, and out comes what they want, with the two runners-up and their scores. It is what lets an assistant tell a price question from a complaint from a booking.
 
 1. **Twenty Intents** → booking, price, hours, location, human, cancel, complaint, opt-out and the rest of what a front desk deals with, with `offtopic` as a real label rather than a catch-all.
